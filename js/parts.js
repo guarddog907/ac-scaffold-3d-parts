@@ -70,6 +70,7 @@ export const CATEGORIES = [
       { slug: "gate-post-7ft", name: "Gate Post (7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 74deg auto" },
       { slug: "gate-riser-post", name: "Gate Riser Post", orientation: "0deg -90deg 0deg", orbit: "30deg 74deg auto" },
       { slug: "gate-hinge-rod", name: "Gate Hinge Rod", orientation: "0deg 0deg 0deg", orbit: "28deg 74deg auto" },
+      { slug: "l-bracket-gate-support", name: "L Bracket (gate support)", orientation: "0deg 0deg 0deg", orbit: "25deg 70deg auto" },
       { slug: "adjustable-gate-lower-post-clamp", name: "Adjustable Gate, lower post clamp", orientation: "0deg 0deg 0deg", orbit: "30deg 70deg auto" },
       { slug: "adjustable-gate-upper-post-clamp", name: "Adjustable Gate, upper post clamp", orientation: "0deg 0deg 0deg", orbit: "30deg 70deg auto" },
       { slug: "adjustable-gate-locking-pin", name: "Adjustable Gate, locking pin", orientation: "0deg 0deg 0deg", orbit: "35deg 68deg auto" },
