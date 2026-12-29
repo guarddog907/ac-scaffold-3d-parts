@@ -5,6 +5,7 @@ export const CATEGORIES = [
     parts: [
       { slug: "leg-7ft", name: "Leg (7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "25deg 78deg auto" },
       { slug: "starter-collar", name: "Starter Collar (2 ft 6 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 72deg auto" },
+      { slug: "starter-collar-short", name: "Starter Collar, short (10.5 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 72deg auto" },
     ],
   },
   {
@@ -17,6 +18,8 @@ export const CATEGORIES = [
     title: "Headers & Trusses",
     parts: [
       { slug: "header-truss-7ft", name: "Header Truss (7 ft shown)", orientation: "0deg 0deg 0deg", orbit: "18deg 72deg auto" },
+      { slug: "header-truss-half-a", name: "Header Truss, split two-piece, half A (14 ft shown)", orientation: "0deg 0deg 0deg", orbit: "18deg 72deg 140%" },
+      { slug: "header-truss-half-b", name: "Header Truss, split two-piece, half B (14 ft shown)", orientation: "0deg 0deg 0deg", orbit: "18deg 72deg 140%" },
       { slug: "header-truss-coupler", name: "Header Truss Coupler", orientation: "0deg 0deg 0deg", orbit: "35deg 68deg auto" },
       { slug: "header-truss-saddle", name: "Header Truss Saddle", orientation: "0deg -90deg 0deg", orbit: "35deg 68deg auto" },
     ],
@@ -25,7 +28,8 @@ export const CATEGORIES = [
     id: "diagonals",
     title: "Diagonals",
     parts: [
-      { slug: "horizontal-diagonal-7x7", name: "Horizontal Diagonal (7 ft × 7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "35deg 52deg auto" },
+      { slug: "horizontal-diagonal-7x7", name: "Horizontal Diagonal, snap-hand end (7 ft × 7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "35deg 52deg auto" },
+      { slug: "horizontal-diagonal-cup-hook-7x7", name: "Horizontal Diagonal, cup-hook end (7 ft × 7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "35deg 52deg auto" },
       { slug: "vertical-diagonal-snap-hand", name: "Vertical Diagonal, snap-hand end (7 ft shown)", orientation: "0deg 0deg 0deg", orbit: "20deg 70deg auto" },
       { slug: "vertical-diagonal-cup-hook", name: "Vertical Diagonal, cup-hook end (7 ft shown)", orientation: "0deg 0deg 0deg", orbit: "20deg 72deg auto" },
     ],
@@ -41,7 +45,8 @@ export const CATEGORIES = [
   {
     id: "jacks",
     title: "Jacks",
-    parts: [{ slug: "screw-jack", name: "Screw Jack (14 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 70deg auto" }],
+    parts: [{ slug: "screw-jack", name: "Screw Jack (14 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 70deg auto" },
+      { slug: "screw-jack-short", name: "Screw Jack, short (8 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 70deg auto" }],
   },
   {
     id: "stairs-ladders",
@@ -63,7 +68,11 @@ export const CATEGORIES = [
       { slug: "adjustable-gate-sliding", name: "Adjustable Gate, sliding section", orientation: "-90deg 0deg 0deg", orbit: "28deg 70deg auto" },
       { slug: "adjustable-gate-hinge-frame", name: "Adjustable Gate, hinge frame", orientation: "0deg 0deg 0deg", orbit: "25deg 70deg auto" },
       { slug: "gate-post-7ft", name: "Gate Post (7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 74deg auto" },
+      { slug: "gate-riser-post", name: "Gate Riser Post", orientation: "0deg -90deg 0deg", orbit: "30deg 74deg auto" },
       { slug: "gate-hinge-rod", name: "Gate Hinge Rod", orientation: "0deg 0deg 0deg", orbit: "28deg 74deg auto" },
+      { slug: "adjustable-gate-lower-post-clamp", name: "Adjustable Gate, lower post clamp", orientation: "0deg 0deg 0deg", orbit: "30deg 70deg auto" },
+      { slug: "adjustable-gate-upper-post-clamp", name: "Adjustable Gate, upper post clamp", orientation: "0deg 0deg 0deg", orbit: "30deg 70deg auto" },
+      { slug: "adjustable-gate-locking-pin", name: "Adjustable Gate, locking pin", orientation: "0deg 0deg 0deg", orbit: "35deg 68deg auto" },
     ],
   },
   {
@@ -71,6 +80,7 @@ export const CATEGORIES = [
     title: "Small Parts",
     parts: [
       { slug: "coupling-pin", name: "Coupling Pin", orientation: "0deg 0deg 0deg", orbit: "35deg 68deg auto" },
+      { slug: "coupling-pin-transition", name: "Coupling Pin, transition", orientation: "0deg 0deg 0deg", orbit: "35deg 68deg auto" },
       { slug: "wedge", name: "Wedge", orientation: "0deg 0deg 0deg", orbit: "35deg 62deg auto" },
     ],
   },
