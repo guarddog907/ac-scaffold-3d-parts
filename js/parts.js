@@ -77,6 +77,13 @@ export const CATEGORIES = [
     ],
   },
   {
+    id: "toeboards",
+    title: "Toe Boards",
+    parts: [
+      { slug: "toeboard-7ft", name: "Toe Board (7 ft shown)", orientation: "0deg 0deg 0deg", orbit: "-140deg 60deg auto" },
+    ],
+  },
+  {
     id: "small-parts",
     title: "Small Parts",
     parts: [
