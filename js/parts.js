@@ -4,8 +4,8 @@ export const CATEGORIES = [
     title: "Legs & Collars",
     parts: [
       { slug: "leg-7ft", name: "Leg (7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "25deg 78deg auto" },
-      { slug: "starter-collar", name: "Starter Collar (2 ft 6 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 72deg auto" },
-      { slug: "starter-collar-short", name: "Starter Collar, short (10.5 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 72deg auto" },
+      { slug: "starter-collar", name: "Starter Collar, solid pin (2 ft 6 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 72deg auto" },
+      { slug: "starter-collar-short", name: "Starter Collar, short, solid pin (10.5 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 72deg auto" },
     ],
   },
   {
@@ -46,7 +46,8 @@ export const CATEGORIES = [
     id: "jacks",
     title: "Jacks",
     parts: [{ slug: "screw-jack", name: "Screw Jack (14 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 70deg auto" },
-      { slug: "screw-jack-short", name: "Screw Jack, short (8 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 70deg auto" }],
+      { slug: "screw-jack-short", name: "Screw Jack, short (8 in shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 70deg auto" },
+      { slug: "stationary-display-jack", name: "Stationary Display Jack", orientation: "0deg -90deg 0deg", orbit: "30deg 70deg auto" }],
   },
   {
     id: "stairs-ladders",
@@ -65,15 +66,13 @@ export const CATEGORIES = [
     title: "Gates",
     parts: [
       { slug: "swing-gate", name: "Swing Gate", orientation: "0deg 0deg 0deg", orbit: "15deg 75deg auto" },
-      { slug: "adjustable-gate-sliding", name: "Adjustable Gate, sliding section", orientation: "-90deg 0deg 0deg", orbit: "28deg 70deg auto" },
-      { slug: "adjustable-gate-hinge-frame", name: "Adjustable Gate, hinge frame", orientation: "0deg 0deg 0deg", orbit: "25deg 70deg auto" },
+      { slug: "adjustable-gate-closed-back-frame", name: "Adjustable Gate, closed-back frame", orientation: "0deg 0deg 0deg", orbit: "25deg 70deg auto" },
+      { slug: "adjustable-gate-closed-back-slider", name: "Adjustable Gate, closed-back sliding section", orientation: "-90deg 0deg 0deg", orbit: "28deg 70deg auto" },
+      { slug: "adjustable-gate-closed-back-locking-pin", name: "Adjustable Gate, closed-back locking pin", orientation: "0deg 0deg 0deg", orbit: "35deg 68deg auto" },
       { slug: "gate-post-7ft", name: "Gate Post (7 ft shown)", orientation: "0deg -90deg 0deg", orbit: "30deg 74deg auto" },
       { slug: "gate-riser-post", name: "Gate Riser Post", orientation: "0deg -90deg 0deg", orbit: "30deg 74deg auto" },
       { slug: "gate-hinge-rod", name: "Gate Hinge Rod", orientation: "0deg 0deg 0deg", orbit: "28deg 74deg auto" },
       { slug: "l-bracket-gate-support", name: "L Bracket (gate support)", orientation: "0deg 0deg 0deg", orbit: "25deg 70deg auto" },
-      { slug: "adjustable-gate-lower-post-clamp", name: "Adjustable Gate, lower post clamp", orientation: "0deg 0deg 0deg", orbit: "30deg 70deg auto" },
-      { slug: "adjustable-gate-upper-post-clamp", name: "Adjustable Gate, upper post clamp", orientation: "0deg 0deg 0deg", orbit: "30deg 70deg auto" },
-      { slug: "adjustable-gate-locking-pin", name: "Adjustable Gate, locking pin", orientation: "0deg 0deg 0deg", orbit: "35deg 68deg auto" },
     ],
   },
   {
